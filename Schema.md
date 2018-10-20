@@ -20,8 +20,8 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
-`Liker_id  `    | integer   | not null, indexed
-` Liked_id `    | integer   | not null, indexed
+`liker_id  `    | integer   | not null, indexed
+` liked_id `    | integer   | not null, indexed
 * index on ```[liker_id, liked_id]```<br>
 * index on ```liked_id```
 * Both ```liker_id``` and ```liked_id``` references ```users```
