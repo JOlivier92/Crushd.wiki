@@ -4,7 +4,6 @@ The following outlines the major MVPs for the first build of crushd.io
 ### 1. New account creation, login, and guest/demo login (10/22/2018, 1 day)
 * Users can sign up, sign, and log out
 * Users can use a demo login to try the site
-* Demo users receive free stock and $2000.00 to start
 * Users can't use certain features (buy/sell) without logging in
 
 ### 2. "Bachelor/Bachelorette" Video Submission (10/24/2018, 2 days)
