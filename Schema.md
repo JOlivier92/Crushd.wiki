@@ -34,6 +34,6 @@ column name     | data type | details
 `title  `       | string    | not null, indexed
 `user_id `      | integer   | not null, indexed, foreign key
 * index on ```user_id``` <br>
-```user_id``` references ```users``` <br>
-has one attached mp4 file
+* ```user_id``` references ```users``` <br>
+* has one attached mp4 file
 --- 
